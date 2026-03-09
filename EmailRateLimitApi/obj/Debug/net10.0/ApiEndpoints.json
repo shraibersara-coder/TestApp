@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "EmailRateLimitApi.Controllers.EmailController",
+    "Method": "Post",
+    "RelativePath": "api/Email",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "EmailRateLimitApi.Models.EmailRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

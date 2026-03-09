@@ -1,0 +1,30 @@
+<div style="width:400px;margin:40px auto;font-family:Arial">
+
+  <h2>Email Sender</h2>
+
+  <input
+    type="email"
+    [formControl]="emailControl"
+    placeholder="Enter email"
+    style="width:100%;padding:8px"
+  />
+
+  <br><br>
+
+  <button
+    (click)="send()"
+    [disabled]="emailControl.invalid"
+    style="padding:10px"
+  >
+    Send
+  </button>
+
+  <div *ngIf="serverTime" style="margin-top:20px;color:green">
+    Server time: {{serverTime | date:'medium'}}  <!-- Formats as readable date/time -->
+  </div>
+
+  <div *ngIf="error" style="margin-top:20px;color:red">
+    {{error}}
+  </div>
+
+</div>
